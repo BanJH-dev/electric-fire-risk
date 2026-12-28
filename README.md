@@ -1,6 +1,6 @@
 # Electric Fire Risk
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BanJH-dev/electric-fire-risk/blob/main/notebooks/data_preprocessing.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1HOge0DQTvvCFKvL7taE2k6Lwfh-1B9C7)
 
 전력 사용량 변화로 전기화재가 갑자기 늘어나는 구간을 찾아낼 수 있는지 분석한 프로젝트입니다.
 
@@ -110,15 +110,13 @@ Recall이 1.0이라는 것은 실제 급증한 달을 하나도 놓치지 않았
 
 ---
 
-# Files
+# Notebook
 
-| File | Description |
-|---|---|
-| notebooks/data_preprocessing.ipynb | 데이터 수집, 전처리, 파생변수 생성, 결측과 이상치 점검 |
+제가 맡은 코드는 Google Colab 노트북에 있습니다. 위의 Open in Colab 버튼으로 바로 열립니다.
 
-노트북은 Google Colab에서 작성했습니다. 상단의 Open in Colab 버튼으로 바로 열 수 있습니다.
+데이터 수집, 전처리, 파생변수 생성, 결측과 이상치 점검까지 들어 있습니다.
 
-모델링 노트북은 팀에서 별도로 관리해 이 저장소에는 포함하지 않았습니다.
+모델링 노트북은 팀에서 별도로 관리해 여기에는 없습니다.
 
 ---
 
